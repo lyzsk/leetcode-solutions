@@ -927,6 +927,7 @@ includes: Java8, Python3, JavaScript, TypeScript, Go, MySQL.
 | 2071 | [.java][java-2071] |                |                |                |                |                  | [back to top] |
 | 2073 | [.java][java-2073] |                |                |                |                |                  | [back to top] |
 | 2075 | [.java][java-2075] |                |                |                |                |                  | [back to top] |
+| 2076 | [.java][java-2076] |                |                |                |                |                  | [back to top] |
 | 2078 | [.java][java-2078] |                |                |                |                |                  | [back to top] |
 | 2081 | [.java][java-2081] |                |                |                |                |                  | [back to top] |
 | 2089 | [.java][java-2089] |                |                |                |                |                  | [back to top] |
@@ -1445,6 +1446,8 @@ includes: Java8, Python3, JavaScript, TypeScript, Go, MySQL.
 | 3904 | [.java][java-3904] |                |                |                |                |                  | [back to top] |
 | 3934 | [.java][java-3934] |                |                |                |                |                  | [back to top] |
 | 3942 | [.java][java-3942] |                |                |                |                |                  | [back to top] |
+| 3946 | [.java][java-3946] |                |                |                |                |                  | [back to top] |
+| 3947 | [.java][java-3947] |                |                |                |                |                  | [back to top] |
 | 3963 | [.java][java-3963] |                |                |                |                |                  | [back to top] |
 | 3970 | [.java][java-3970] |                |                |                |                |                  | [back to top] |
 
@@ -2548,6 +2551,7 @@ includes: Java8, Python3, JavaScript, TypeScript, Go, MySQL.
 [java-2071]: ./java-solutions/2071-maximum-number-of-tasks-you-can-assign/src/Solution.java
 [java-2073]: ./java-solutions/2073-time-needed-to-buy-tickets/src/Solution.java
 [java-2075]: ./java-solutions/2075-decode-the-slanted-ciphertext/src/Solution.java
+[java-2076]: ./java-solutions/2076-process-restricted-friend-requests/src/Solution.java
 [java-2078]: ./java-solutions/2078-two-furthest-houses-with-different-colors/src/Solution.java
 [java-2081]: ./java-solutions/2081-sum-of-k-mirror-numbers/src/Solution.java
 [java-2089]: ./java-solutions/2089-find-target-indices-after-sorting-array/src/Solution.java
@@ -3097,6 +3101,8 @@ includes: Java8, Python3, JavaScript, TypeScript, Go, MySQL.
 [java-3904]: ./java-solutions/3904-smallest-stable-index-ii/src/Solution.java
 [java-3934]: ./java-solutions/3934-smallest-unique-subarray/src/Solution.java
 [java-3942]: ./java-solutions/3942-minimum-operations-to-sort-a-permutation/src/Solution.java
+[java-3946]: ./java-solutions/3946-maximum-number-of-items-from-sale-i/src/Solution.java
+[java-3947]: ./java-solutions/3947-maximum-number-of-items-from-sale-ii/src/Solution.java
 [java-3963]: ./java-solutions/3963-create-grid-with-exactly-one-path/src/Solution.java
 [java-3970]: ./java-solutions/3970-shortest-path-with-at-most-k-consecutive-identical-characters/src/Solution.java
 [java-offer-03]: ./java-solutions/offer-03-shu-zu-zhong-zhong-fu-de-shu-zi-lcof/src/Solution.java
