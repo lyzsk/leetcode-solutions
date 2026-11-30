@@ -641,6 +641,7 @@ includes: Java8, Python3, JavaScript, TypeScript, Go, MySQL.
 | 1352 | [.java][java-1352] |                |                |                |                |                  | [back to top] |
 | 1353 | [.java][java-1353] |                |                |                |                |                  | [back to top] |
 | 1356 | [.java][java-1356] |                |                |                |                |                  | [back to top] |
+| 1357 | [.java][java-1357] |                |                |                |                |                  | [back to top] |
 | 1358 | [.java][java-1358] |                |                |                |                |                  | [back to top] |
 | 1367 | [.java][java-1367] |                |                |                |                |                  | [back to top] |
 | 1368 | [.java][java-1368] |                |                |                |                |                  | [back to top] |
@@ -2210,6 +2211,7 @@ includes: Java8, Python3, JavaScript, TypeScript, Go, MySQL.
 [java-1352]: ./java-solutions/1352-product-of-the-last-k-numbers/src/ProductOfNumbers.java
 [java-1353]: ./java-solutions/1353-maximum-number-of-events-that-can-be-attended/src/Solution.java
 [java-1356]: ./java-solutions/1356-sort-integers-by-the-number-of-1-bits/src/Solution.java
+[java-1357]: ./java-solutions/1357-apply-discount-every-n-orders/src/Cashier.java
 [java-1358]: ./java-solutions/1358-number-of-substrings-containing-all-three-characters/src/Solution.java
 [java-1380]: ./java-solutions/1380-lucky-numbers-in-a-matrix/src/Solution.java
 [sql-1393]: ./sql-solutions/1393-capital-gainloss/solution.sql
