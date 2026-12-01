@@ -584,6 +584,7 @@ includes: Java8, Python3, JavaScript, TypeScript, Go, MySQL.
 | 1190 | [.java][java-1190] |                |                |                |                |                  | [back to top] |
 | 1193 |                    |                |                |                |                | [.sql][sql-1193] | [back to top] |
 | 1200 | [.java][java-1200] |                |                |                |                |                  | [back to top] |
+| 1201 | [.java][java-1201] |                |                |                |                |                  | [back to top] |
 | 1204 |                    |                |                |                |                | [.sql][sql-1204] | [back to top] |
 | 1207 | [.java][java-1207] | [.py][py-1207] |                |                |                |                  | [back to top] |
 | 1208 | [.java][java-1208] |                |                |                |                |                  | [back to top] |
@@ -2149,6 +2150,7 @@ includes: Java8, Python3, JavaScript, TypeScript, Go, MySQL.
 [java-1190]: ./java-solutions/1190-reverse-substrings-between-each-pair-of-parentheses/src/Solution.java
 [sql-1193]: ./sql-solutions/1193-monthly-transactions-i/solution.sql
 [java-1200]: ./java-solutions/1200-minimum-absolute-difference/src/Solution.java
+[java-1201]: ./java-solutions/1201-ugly-number-iii/src/Solution.java
 [sql-1204]: ./sql-solutions/1204-last-person-to-fit-in-the-bus/solution.sql
 [java-1207]: ./java-solutions/1207-unique-number-of-occurrences/src/Solution.java
 [py-1207]: ./python-solutions/1207-unique-number-of-occurrences/solution.py
