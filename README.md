@@ -585,6 +585,7 @@ includes: Java8, Python3, JavaScript, TypeScript, Go, MySQL.
 | 1193 |                    |                |                |                |                | [.sql][sql-1193] | [back to top] |
 | 1200 | [.java][java-1200] |                |                |                |                |                  | [back to top] |
 | 1202 | [.java][java-1202] |                |                |                |                |                  | [back to top] |
+| 1203 | [.java][java-1203] |                |                |                |                |                  | [back to top] |
 | 1201 | [.java][java-1201] |                |                |                |                |                  | [back to top] |
 | 1204 |                    |                |                |                |                | [.sql][sql-1204] | [back to top] |
 | 1207 | [.java][java-1207] | [.py][py-1207] |                |                |                |                  | [back to top] |
@@ -2152,6 +2153,7 @@ includes: Java8, Python3, JavaScript, TypeScript, Go, MySQL.
 [sql-1193]: ./sql-solutions/1193-monthly-transactions-i/solution.sql
 [java-1200]: ./java-solutions/1200-minimum-absolute-difference/src/Solution.java
 [java-1202]: ./java-solutions/1202-smallest-string-with-swaps/src/Solution.java
+[java-1203]: ./java-solutions/1203-sort-items-by-groups-respecting-dependencies/src/Solution.java
 [java-1201]: ./java-solutions/1201-ugly-number-iii/src/Solution.java
 [sql-1204]: ./sql-solutions/1204-last-person-to-fit-in-the-bus/solution.sql
 [java-1207]: ./java-solutions/1207-unique-number-of-occurrences/src/Solution.java
