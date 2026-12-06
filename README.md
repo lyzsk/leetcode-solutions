@@ -1373,6 +1373,7 @@ includes: Java8, Python3, JavaScript, TypeScript, Go, MySQL.
 | 3551 | [.java][java-3551] |                |                |                |                |                  | [back to top] |
 | 3558 | [.java][java-3558] |                |                |                |                |                  | [back to top] |
 | 3559 | [.java][java-3559] |                |                |                |                |                  | [back to top] |
+| 3561 | [.java][java-3561] |                |                |                |                |                  | [back to top] |
 | 3562 | [.java][java-3562] |                |                |                |                |                  | [back to top] |
 | 3567 | [.java][java-3567] |                |                |                |                |                  | [back to top] |
 | 3568 | [.java][java-3568] |                |                |                |                |                  | [back to top] |
@@ -3033,6 +3034,7 @@ includes: Java8, Python3, JavaScript, TypeScript, Go, MySQL.
 [java-3551]: ./java-solutions/3551-minimum-swaps-to-sort-by-digit-sum/src/Solution.java
 [java-3558]: ./java-solutions/3558-number-of-ways-to-assign-edge-weights-i/src/Solution.java
 [java-3559]: ./java-solutions/3559-number-of-ways-to-assign-edge-weights-ii/src/Solution.java
+[java-3561]: ./java-solutions/3561-resulting-string-after-adjacent-removals/src/Solution.java
 [java-3562]: ./java-solutions/3562-maximum-profit-from-trading-stocks-with-discounts/src/Solution.java
 [java-3567]: ./java-solutions/3567-minimum-absolute-difference-in-sliding-submatrix/src/Solution.java
 [java-3568]: ./java-solutions/3568-minimum-moves-to-clean-the-classroom/src/Solution.java
