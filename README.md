@@ -934,6 +934,7 @@ includes: Java8, Python3, JavaScript, TypeScript, Go, MySQL.
 | 2076 | [.java][java-2076] |                |                |                |                |                  | [back to top] |
 | 2078 | [.java][java-2078] |                |                |                |                |                  | [back to top] |
 | 2081 | [.java][java-2081] |                |                |                |                |                  | [back to top] |
+| 2086 | [.java][java-2086] |                |                |                |                |                  | [back to top] |
 | 2089 | [.java][java-2089] |                |                |                |                |                  | [back to top] |
 | 2091 | [.java][java-2091] |                |                |                |                |                  | [back to top] |
 | 2092 | [.java][java-2092] |                |                |                |                |                  | [back to top] |
@@ -2564,6 +2565,7 @@ includes: Java8, Python3, JavaScript, TypeScript, Go, MySQL.
 [java-2076]: ./java-solutions/2076-process-restricted-friend-requests/src/Solution.java
 [java-2078]: ./java-solutions/2078-two-furthest-houses-with-different-colors/src/Solution.java
 [java-2081]: ./java-solutions/2081-sum-of-k-mirror-numbers/src/Solution.java
+[java-2086]: ./java-solutions/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/src/Solution.java
 [java-2089]: ./java-solutions/2089-find-target-indices-after-sorting-array/src/Solution.java
 [java-2091]: ./java-solutions/2091-removing-minimum-and-maximum-from-array/src/Solution.java
 [java-2092]: ./java-solutions/2092-find-all-people-with-secret/src/Solution.java
