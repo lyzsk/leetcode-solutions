@@ -1004,6 +1004,7 @@ includes: Java8, Python3, JavaScript, TypeScript, Go, MySQL.
 | 2290 | [.java][java-2290] |                |                |                |                |                  | [back to top] |
 | 2294 | [.java][java-2294] |                |                |                |                |                  | [back to top] |
 | 2300 | [.java][java-2300] |                |                |                |                |                  | [back to top] |
+| 2301 | [.java][java-2301] |                |                |                |                |                  | [back to top] |
 | 2302 | [.java][java-2302] |                |                |                |                |                  | [back to top] |
 | 2303 | [.java][java-2303] |                |                |                |                |                  | [back to top] |
 | 2311 | [.java][java-2311] |                |                |                |                |                  | [back to top] |
@@ -2641,6 +2642,7 @@ includes: Java8, Python3, JavaScript, TypeScript, Go, MySQL.
 [java-2290]: ./java-solutions/2290-minimum-obstacle-removal-to-reach-corner/src/Solution.java
 [java-2294]: ./java-solutions/2294-partition-array-such-that-maximum-difference-is-k/src/Solution.java
 [java-2300]: ./java-solutions/2300-successful-pairs-of-spells-and-potions/src/Solution.java
+[java-2301]: ./java-solutions/2301-match-substring-after-replacement/src/Solution.java
 [java-2302]: ./java-solutions/2302-count-subarrays-with-score-less-than-k/src/Solution.java
 [java-2303]: ./java-solutions/2303-calculate-amount-paid-in-taxes/src/Solution.java
 [java-2311]: ./java-solutions/2311-longest-binary-subsequence-less-than-or-equal-to-k/src/Solution.java
