@@ -840,6 +840,7 @@ includes: Java8, Python3, JavaScript, TypeScript, Go, MySQL.
 | 1834 | [.java][java-1834] |                |                |                |                |                  | [back to top] |
 | 1838 | [.java][java-1838] | [.py][py-1838] | [.js][js-1838] |                |                |                  | [back to top] |
 | 1840 | [.java][java-1840] |                |                |                |                |                  | [back to top] |
+| 1844 | [.java][java-1844] |                |                |                |                |                  | [back to top] |
 | 1845 | [.java][java-1845] |                |                |                |                |                  | [back to top] |
 | 1846 | [.java][java-1846] | [.py][py-1846] | [.js][js-1846] |                |                |                  | [back to top] |
 | 1848 | [.java][java-1848] |                |                |                |                |                  | [back to top] |
@@ -1426,6 +1427,7 @@ includes: Java8, Python3, JavaScript, TypeScript, Go, MySQL.
 | 3723 | [.java][java-3723] |                |                |                |                |                  | [back to top] |
 | 3727 | [.java][java-3727] |                |                |                |                |                  | [back to top] |
 | 3731 | [.java][java-3731] |                |                |                |                |                  | [back to top] |
+| 3732 | [.java][java-3732] |                |                |                |                |                  | [back to top] |
 | 3734 | [.java][java-3734] |                |                |                |                |                  | [back to top] |
 | 3736 | [.java][java-3736] |                |                |                |                |                  | [back to top] |
 | 3737 | [.java][java-3737] |                |                |                |                |                  | [back to top] |
@@ -2459,6 +2461,7 @@ includes: Java8, Python3, JavaScript, TypeScript, Go, MySQL.
 [py-1838]: ./python-solutions/1838-frequency-of-the-most-frequent-element/solution.py
 [js-1838]: ./javascript-solutions/1838-frequency-of-the-most-frequent-element/solution.js
 [java-1840]: ./java-solutions/1840-maximum-building-height/src/Solution.java
+[java-1844]: ./java-solutions/1844-replace-all-digits-with-characters/src/Solution.java
 [java-1845]: ./java-solutions/1845-seat-reservation-manager/src/SeatManager.java
 [java-1846]: ./java-solutions/1846-maximum-element-after-decreasing-and-rearranging/src/Solution.java
 [py-1846]: ./python-solutions/1846-maximum-element-after-decreasing-and-rearranging/solution.py
@@ -3091,6 +3094,7 @@ includes: Java8, Python3, JavaScript, TypeScript, Go, MySQL.
 [java-3723]: ./java-solutions/3723-maximize-sum-of-squares-of-digits/src/Solution.java
 [java-3727]: ./java-solutions/3727-maximum-alternating-sum-of-squares/src/Solution.java
 [java-3731]: ./java-solutions/3731-find-missing-elements/src/Solution.java
+[java-3732]: ./java-solutions/3732-maximum-product-of-three-elements-after-one-replacement/src/Solution.java
 [java-3734]: ./java-solutions/3734-lexicographically-smallest-palindromic-permutation-greater-than-target/src/Solution.java
 [java-3736]: ./java-solutions/3736-minimum-moves-to-equal-array-elements-iii/src/Solution.java
 [java-3737]: ./java-solutions/3737-count-subarrays-with-majority-element-i/src/Solution.java
