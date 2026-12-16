@@ -1432,6 +1432,7 @@ includes: Java8, Python3, JavaScript, TypeScript, Go, MySQL.
 | 3734 | [.java][java-3734] |                |                |                |                |                  | [back to top] |
 | 3736 | [.java][java-3736] |                |                |                |                |                  | [back to top] |
 | 3737 | [.java][java-3737] |                |                |                |                |                  | [back to top] |
+| 3738 | [.java][java-3738] |                |                |                |                |                  | [back to top] |
 | 3739 | [.java][java-3739] |                |                |                |                |                  | [back to top] |
 | 3740 | [.java][java-3740] |                |                |                |                |                  | [back to top] |
 | 3741 | [.java][java-3741] |                |                |                |                |                  | [back to top] |
@@ -3100,6 +3101,7 @@ includes: Java8, Python3, JavaScript, TypeScript, Go, MySQL.
 [java-3734]: ./java-solutions/3734-lexicographically-smallest-palindromic-permutation-greater-than-target/src/Solution.java
 [java-3736]: ./java-solutions/3736-minimum-moves-to-equal-array-elements-iii/src/Solution.java
 [java-3737]: ./java-solutions/3737-count-subarrays-with-majority-element-i/src/Solution.java
+[java-3738]: ./java-solutions/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/src/Solution.java
 [java-3739]: ./java-solutions/3739-count-subarrays-with-majority-element-ii/src/Solution.java
 [java-3740]: ./java-solutions/3740-minimum-distance-between-three-equal-elements-i/src/Solution.java
 [java-3741]: ./java-solutions/3741-minimum-distance-between-three-equal-elements-ii/src/Solution.java
