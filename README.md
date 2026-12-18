@@ -1353,6 +1353,7 @@ includes: Java8, Python3, JavaScript, TypeScript, Go, MySQL.
 | 3495 | [.java][java-3495] |                |                |                |                |                  | [back to top] |
 | 3498 | [.java][java-3498] |                |                |                |                |                  | [back to top] |
 | 3499 | [.java][java-3499] |                |                |                |                |                  | [back to top] |
+| 3500 | [.java][java-3500] |                |                |                |                |                  | [back to top] |
 | 3501 | [.java][java-3501] |                |                |                |                |                  | [back to top] |
 | 3505 | [.java][java-3505] |                |                |                |                |                  | [back to top] |
 | 3507 | [.java][java-3507] |                |                |                |                |                  | [back to top] |
@@ -3023,6 +3024,7 @@ includes: Java8, Python3, JavaScript, TypeScript, Go, MySQL.
 [java-3495]: ./java-solutions/3495-minimum-operations-to-make-array-elements-zero/src/Solution.java
 [java-3498]: ./java-solutions/3498-reverse-degree-of-a-string/src/Solution.java
 [java-3499]: ./java-solutions/3499-maximize-active-section-with-trade-i/src/Solution.java
+[java-3500]: ./java-solutions/3500-minimum-cost-to-divide-array-into-subarrays/src/Solution.java
 [java-3501]: ./java-solutions/3501-maximize-active-section-with-trade-ii/src/Solution.java
 [java-3505]: ./java-solutions/3505-minimum-operations-to-make-elements-within-k-subarrays-equal/src/Solution.java
 [java-3507]: ./java-solutions/3507-minimum-pair-removal-to-sort-array-i/src/Solution.java
