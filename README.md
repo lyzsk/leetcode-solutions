@@ -886,6 +886,7 @@ includes: Java8, Python3, JavaScript, TypeScript, Go, MySQL.
 | 1945 | [.java][java-1945] |                |                |                |                |                  | [back to top] |
 | 1948 | [.java][java-1948] |                |                |                |                |                  | [back to top] |
 | 1957 | [.java][java-1957] |                |                |                |                |                  | [back to top] |
+| 1961 | [.java][java-1961] |                |                |                |                |                  | [back to top] |
 | 1962 | [.java][java-1962] |                |                |                |                |                  | [back to top] |
 | 1963 | [.java][java-1963] |                |                |                |                |                  | [back to top] |
 | 1964 | [.java][java-1964] |                |                |                |                |                  | [back to top] |
@@ -945,6 +946,7 @@ includes: Java8, Python3, JavaScript, TypeScript, Go, MySQL.
 | 2096 | [.java][java-2096] |                |                |                |                |                  | [back to top] |
 | 2097 | [.java][java-2097] |                |                |                |                |                  | [back to top] |
 | 2099 | [.java][java-2099] |                |                |                |                |                  | [back to top] |
+| 2104 | [.java][java-2104] |                |                |                |                |                  | [back to top] |
 | 2106 | [.java][java-2106] |                |                |                |                |                  | [back to top] |
 | 2108 | [.java][java-2108] | [.py][py-2108] |                |                |                |                  | [back to top] |
 | 2109 | [.java][java-2109] |                |                |                |                |                  | [back to top] |
@@ -2519,6 +2521,7 @@ includes: Java8, Python3, JavaScript, TypeScript, Go, MySQL.
 [java-1945]: ./java-solutions/1945-sum-of-digits-of-string-after-convert/src/Solution.java
 [java-1948]: ./java-solutions/1948-delete-duplicate-folders-in-system/src/Solution.java
 [java-1957]: ./java-solutions/1957-delete-characters-to-make-fancy-string/src/Solution.java
+[java-1961]: ./java-solutions/1961-check-if-string-is-a-prefix-of-array/src/Solution.java
 [java-1962]: ./java-solutions/1962-remove-stones-to-minimize-the-total/src/Solution.java
 [java-1963]: ./java-solutions/1963-minimum-number-of-swaps-to-make-the-string-balanced/src/Solution.java
 [java-1964]: ./java-solutions/1964-find-the-longest-valid-obstacle-course-at-each-position/src/Solution.java
@@ -2585,6 +2588,7 @@ includes: Java8, Python3, JavaScript, TypeScript, Go, MySQL.
 [java-2096]: ./java-solutions/2096-step-by-step-directions-from-a-binary-tree-node-to-another/src/Solution.java
 [java-2097]: ./java-solutions/2097-valid-arrangement-of-pairs/src/Solution.java
 [java-2099]: ./java-solutions/2099-find-subsequence-of-length-k-with-the-largest-sum/src/Solution.java
+[java-2104]: ./java-solutions/2104-sum-of-subarray-ranges/src/Solution.java
 [java-2106]: ./java-solutions/2106-maximum-fruits-harvested-after-at-most-k-steps/src/Solution.java
 [java-2108]: ./java-solutions/2108-find-first-palindromic-string-in-the-array/src/Solution.java
 [py-2108]: ./python-solutions/2108-find-first-palindromic-string-in-the-array/solution.py
