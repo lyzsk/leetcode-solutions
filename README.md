@@ -927,6 +927,7 @@ includes: Java8, Python3, JavaScript, TypeScript, Go, MySQL.
 | 2056 | [.java][java-2056] |                |                |                |                |                  | [back to top] |
 | 2057 | [.java][java-2057] |                |                |                |                |                  | [back to top] |
 | 2058 | [.java][java-2058] |                |                |                |                |                  | [back to top] |
+| 2060 | [.java][java-2060] |                |                |                |                |                  | [back to top] |
 | 2064 | [.java][java-2064] |                |                |                |                |                  | [back to top] |
 | 2069 | [.java][java-2069] |                |                |                |                |                  | [back to top] |
 | 2070 | [.java][java-2070] |                |                |                |                |                  | [back to top] |
@@ -2569,6 +2570,7 @@ includes: Java8, Python3, JavaScript, TypeScript, Go, MySQL.
 [java-2056]: ./java-solutions/2056-number-of-valid-move-combinations-on-chessboard/src/Solution.java
 [java-2057]: ./java-solutions/2057-smallest-index-with-equal-value/src/Solution.java
 [java-2058]: ./java-solutions/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points/src/Solution.java
+[java-2060]: ./java-solutions/2060-check-if-an-original-string-exists-given-two-encoded-strings/src/Solution.java
 [java-2064]: ./java-solutions/2064-minimized-maximum-of-products-distributed-to-any-store/src/Solution.java
 [java-2069]: ./java-solutions/2069-walking-robot-simulation-ii/src/Robot.java
 [java-2070]: ./java-solutions/2070-most-beautiful-item-for-each-query/src/Solution.java
