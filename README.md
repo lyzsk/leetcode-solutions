@@ -1376,6 +1376,7 @@ includes: Java8, Python3, JavaScript, TypeScript, Go, MySQL.
 | 3539 | [.java][java-3539] |                |                |                |                |                  | [back to top] |
 | 3541 | [.java][java-3541] |                |                |                |                |                  | [back to top] |
 | 3542 | [.java][java-3542] |                |                |                |                |                  | [back to top] |
+| 3545 | [.java][java-3545] |                |                |                |                |                  | [back to top] |
 | 3546 | [.java][java-3546] |                |                |                |                |                  | [back to top] |
 | 3548 | [.java][java-3548] |                |                |                |                |                  | [back to top] |
 | 3550 | [.java][java-3550] |                |                |                |                |                  | [back to top] |
@@ -3050,6 +3051,7 @@ includes: Java8, Python3, JavaScript, TypeScript, Go, MySQL.
 [java-3539]: ./java-solutions/3539-find-sum-of-array-product-of-magical-sequences/src/Solution.java
 [java-3541]: ./java-solutions/3541-find-most-frequent-vowel-and-consonant/src/Solution.java
 [java-3542]: ./java-solutions/3542-minimum-operations-to-convert-all-elements-to-zero/src/Solution.java
+[java-3545]: ./java-solutions/3545-minimum-deletions-for-at-most-k-distinct-characters/src/Solution.java
 [java-3546]: ./java-solutions/3546-equal-sum-grid-partition-i/src/Solution.java
 [java-3548]: ./java-solutions/3548-equal-sum-grid-partition-ii/src/Solution.java
 [java-3550]: ./java-solutions/3550-smallest-index-with-digit-sum-equal-to-index/src/Solution.java
