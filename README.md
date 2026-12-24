@@ -999,6 +999,7 @@ includes: Java8, Python3, JavaScript, TypeScript, Go, MySQL.
 | 2244 | [.java][java-2244] |                |                |                |                |                  | [back to top] |
 | 2256 | [.java][java-2256] |                |                |                |                |                  | [back to top] |
 | 2257 | [.java][java-2257] |                |                |                |                |                  | [back to top] |
+| 2262 | [.java][java-2262] |                |                |                |                |                  | [back to top] |
 | 2264 | [.java][java-2264] |                |                |                |                |                  | [back to top] |
 | 2265 | [.java][java-2265] |                |                |                |                |                  | [back to top] |
 | 2267 | [.java][java-2267] |                |                |                |                |                  | [back to top] |
@@ -2648,6 +2649,7 @@ includes: Java8, Python3, JavaScript, TypeScript, Go, MySQL.
 [java-2244]: ./java-solutions/2244-minimum-rounds-to-complete-all-tasks/src/Solution.java
 [java-2256]: ./java-solutions/2256-minimum-average-difference/src/Solution.java
 [java-2257]: ./java-solutions/2257-count-unguarded-cells-in-the-grid/src/Solution.java
+[java-2262]: ./java-solutions/2262-total-appeal-of-a-string/src/Solution.java
 [java-2264]: ./java-solutions/2264-largest-3-same-digit-number-in-string/src/Solution.java
 [java-2265]: ./java-solutions/2265-count-nodes-equal-to-average-of-subtree/src/Solution.java
 [java-2267]: ./java-solutions/2267-check-if-there-is-a-valid-parentheses-string-path/src/Solution.java
