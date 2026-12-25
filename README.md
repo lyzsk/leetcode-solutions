@@ -374,6 +374,7 @@ includes: Java8, Python3, JavaScript, TypeScript, Go, MySQL.
 | 0662 | [.java][java-0662] | [.py][py-0662] |                |                | [.go][go-0662] |                  | [back to top] |
 | 0664 | [.java][java-0664] |                |                |                |                |                  | [back to top] |
 | 0670 | [.java][java-0670] |                |                |                |                |                  | [back to top] |
+| 0672 | [.java][java-0672] |                |                |                |                |                  | [back to top] |
 | 0678 | [.java][java-0678] |                |                |                |                |                  | [back to top] |
 | 0679 | [.java][java-0679] |                |                |                |                |                  | [back to top] |
 | 0680 | [.java][java-0680] |                |                |                |                |                  | [back to top] |
@@ -1923,6 +1924,7 @@ includes: Java8, Python3, JavaScript, TypeScript, Go, MySQL.
 [go-0662]: ./golang-solutions/0662-maximum-width-of-binary-tree/solution.go
 [java-0664]: ./java-solutions/0664-strange-printer/src/Solution.java
 [java-0670]: ./java-solutions/0670-maximum-swap/src/Solution.java
+[java-0672]: ./java-solutions/0672-bulb-switcher-ii/src/Solution.java
 [java-0678]: ./java-solutions/0678-valid-parenthesis-string/src/Solution.java
 [java-0679]: ./java-solutions/0679-24-game/src/Solution.java
 [java-0680]: ./java-solutions/0680-valid-palindrome-ii/src/Solution.java
