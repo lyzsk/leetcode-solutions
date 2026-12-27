@@ -1453,6 +1453,7 @@ includes: Java8, Python3, JavaScript, TypeScript, Go, MySQL.
 | 3789 | [.java][java-3789] |                |                |                |                |                  | [back to top] |
 | 3838 | [.java][java-3838] |                |                |                |                |                  | [back to top] |
 | 3841 | [.java][java-3841] |                |                |                |                |                  | [back to top] |
+| 3842 | [.java][java-3842] |                |                |                |                |                  | [back to top] |
 | 3863 | [.java][java-3863] |                |                |                |                |                  | [back to top] |
 | 3867 | [.java][java-3867] |                |                |                |                |                  | [back to top] |
 | 3870 | [.java][java-3870] |                |                |                |                |                  | [back to top] |
@@ -1463,6 +1464,7 @@ includes: Java8, Python3, JavaScript, TypeScript, Go, MySQL.
 | 3882 | [.java][java-3882] |                |                |                |                |                  | [back to top] |
 | 3884 | [.java][java-3884] |                |                |                |                |                  | [back to top] |
 | 3886 | [.java][java-3886] |                |                |                |                |                  | [back to top] |
+| 3894 | [.java][java-3894] |                |                |                |                |                  | [back to top] |
 | 3903 | [.java][java-3903] |                |                |                |                |                  | [back to top] |
 | 3904 | [.java][java-3904] |                |                |                |                |                  | [back to top] |
 | 3934 | [.java][java-3934] |                |                |                |                |                  | [back to top] |
@@ -3130,6 +3132,7 @@ includes: Java8, Python3, JavaScript, TypeScript, Go, MySQL.
 [java-3789]: ./java-solutions/3789-minimum-cost-to-acquire-required-items/src/Solution.java
 [java-3838]: ./java-solutions/3838-weighted-word-mapping/src/Solution.java
 [java-3841]: ./java-solutions/3841-palindromic-path-queries-in-a-tree/src/Solution.java
+[java-3842]: ./java-solutions/3842-toggle-light-bulbs/src/Solution.java
 [java-3863]: ./java-solutions/3863-minimum-operations-to-sort-a-string/src/Solution.java
 [java-3867]: ./java-solutions/3867-sum-of-gcd-of-formed-pairs/src/Solution.java
 [java-3870]: ./java-solutions/3870-count-commas-in-range/src/Solution.java
@@ -3140,6 +3143,7 @@ includes: Java8, Python3, JavaScript, TypeScript, Go, MySQL.
 [java-3882]: ./java-solutions/3882-minimum-xor-path-in-a-grid/src/Solution.java
 [java-3884]: ./java-solutions/3884-first-matching-character-from-both-ends/src/Solution.java
 [java-3886]: ./java-solutions/3886-sum-of-sortable-integers/src/Solution.java
+[java-3894]: ./java-solutions/3894-traffic-signal-color/src/Solution.java
 [java-3903]: ./java-solutions/3903-smallest-stable-index-i/src/Solution.java
 [java-3904]: ./java-solutions/3904-smallest-stable-index-ii/src/Solution.java
 [java-3934]: ./java-solutions/3934-smallest-unique-subarray/src/Solution.java
