@@ -1472,6 +1472,7 @@ includes: Java8, Python3, JavaScript, TypeScript, Go, MySQL.
 | 3946 | [.java][java-3946] |                |                |                |                |                  | [back to top] |
 | 3947 | [.java][java-3947] |                |                |                |                |                  | [back to top] |
 | 3963 | [.java][java-3963] |                |                |                |                |                  | [back to top] |
+| 3964 | [.java][java-3964] |                |                |                |                |                  | [back to top] |
 | 3970 | [.java][java-3970] |                |                |                |                |                  | [back to top] |
 | 3983 | [.java][java-3983] |                |                |                |                |                  | [back to top] |
 
@@ -3151,6 +3152,7 @@ includes: Java8, Python3, JavaScript, TypeScript, Go, MySQL.
 [java-3946]: ./java-solutions/3946-maximum-number-of-items-from-sale-i/src/Solution.java
 [java-3947]: ./java-solutions/3947-maximum-number-of-items-from-sale-ii/src/Solution.java
 [java-3963]: ./java-solutions/3963-create-grid-with-exactly-one-path/src/Solution.java
+[java-3964]: ./java-solutions/3964-minimum-lights-to-illuminate-a-road/src/Solution.java
 [java-3970]: ./java-solutions/3970-shortest-path-with-at-most-k-consecutive-identical-characters/src/Solution.java
 [java-3983]: ./java-solutions/3983-subsequence-after-one-replacement/src/Solution.java
 [java-offer-03]: ./java-solutions/offer-03-shu-zu-zhong-zhong-fu-de-shu-zi-lcof/src/Solution.java
